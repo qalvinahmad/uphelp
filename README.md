@@ -4,6 +4,8 @@
 
 Aplikasi Flutter untuk Android, iOS, dan web. Kode sumbernya ada di repositori privat. Repositori ini berisi showcase.
 
+**Demo web:** https://uphelp-ivory.vercel.app
+
 ![Promo UpHelp](assets/promo.gif)
 
 ## Fitur
